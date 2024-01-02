@@ -15,14 +15,14 @@ Support for legacy color codes `(&1&l)` will be dropped in near future.
 
 It became a bit longer, but it's a way easy to read and maintain.
 
-# Tags
+# 🔖 Tags
 Here is a list of all tags currently supported by the **nightcore**.
 
-## Generic
+## 💡 Generic
 * `<br>` - Line break.
 * `<r>Text</r>` - Resets all text colors, formation, font and hover/click events.
 
-## Default Colors
+## 🎨 Default Colors
 **nightcore** provides a bunch of default ready to use color tags. You can override them with your own HEX codes in the config.
 
 * `<white>Text</white>` - White color. Close to `&f`.
@@ -46,27 +46,27 @@ Here is a list of all tags currently supported by the **nightcore**.
 * `<light_purple>Text</light_purple>` - Light Purple color.
 * `<light_pink>Text</light_pink>` - Light Pink color.
 
-## HEX Color
+## 🖌 HEX Color
 * `<#000000>Text</#000000>` - Colors the text in `#000000` hex color.
 
-## Gradient
+## 🌈 Gradient
 * `<gradient:#ff0000:#00ff00>Gradiented Text</gradint>` - Creates a gradient with `#ff0000` to `#00ff00` colors for a text.
 
-## Font
+## 🔤 Font
 * `<font:"font_name">Custom Font Text</font>` - Sets `font_name` as a text font.
 
-## Font Style
+## 🪄 Font Style
 * `<b>Text</b>` - Bold. Similar to legacy `&l`.
 * `<i>Text</i>` - Italic. Similar to legacy `&o`.
 * `<o>Text</o>` - Obfuscated. Similar to legacy `&k`.
 * `<s>Text</s>` - Strikethrough. Similar to legacy `&m`.
 * `<u>Text</u>` - Underlined. Similar to legacy `&n`.
 
-## Hover Event
+## 💬 Hover Event
 * `<hover:show_text:"<green>This is hoverable text!">Hover Me</hover>` - Creates a hoverable text. You can use other tags inside.
 * `<hover:show_item:"NBT or Material">Hover Me</hover>` - Displays an item when hover the text. You need a string of the compressed item NBT data or item material name.
 
-## Click Event
+## 🕹 Click Event
 * `<click:run_command:"/say Hello!">Click me!</click>` - Runs a command when clicked.
 * `<click:suggest_command:"/say Hello!">Click me!</click>` - Suggests a command when clicked.
 * `<click:copy_to_clipboard:"Copied Text">Click me!</click>` - Copies text to clipboard when clicked.
