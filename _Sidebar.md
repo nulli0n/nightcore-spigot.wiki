@@ -4,6 +4,7 @@
 <ul>
 <li>⌨ <a href="https://github.com/nulli0n/nightcore-spigot/wiki/Commands">Commands</a></li>
 <li>⛔ <a href="https://github.com/nulli0n/nightcore-spigot/wiki/Permissions">Permissions</a></li>
+<li>🚚 <a href="https://github.com/nulli0n/nightcore-spigot/wiki/Migration-from-NexEngine">Migration from NexEngine</a></li>
 </ul>
 
 <h2>🧩 Configuration</h2>
