@@ -47,7 +47,7 @@ Here is a list of all tags currently supported by the **nightcore**.
 * `<light_pink>Text</light_pink>` - Light Pink color.
 
 ## 🖌 HEX Color
-* `<#000000>Text</#000000>` - Colors the text in `#000000` hex color.
+* `<color:#ff0000>Text</color>` - Colors the text in `#ff0000` hex color.
 
 ## 🌈 Gradient
 * `<gradient:#ff0000:#00ff00>Gradiented Text</gradint>` - Creates a gradient with `#ff0000` to `#00ff00` colors for a text.
