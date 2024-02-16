@@ -19,10 +19,12 @@ Message:
 ```
 
 ### Notes
-* When using **Message Tags** with **YAML List** syntax, the first line will be parsed as empty line. So keep this in mind, especially when using `output:"titles"` tag.
+* When using **YAML List** syntax, all empty lines will be skipped and not displayed in game.
 ```yaml
 Message:
-- '<noprefix>' # This will be sent as empty line in game.
+- '<noprefix>' # This will be empty line after tag(s) got parsed, skipped.
+- '' # Also empty line, skipped
+- ' ' # Not empty (whitespace), will be displayed.
 - 'Some Text'
 - 'Another Text'
 ```
