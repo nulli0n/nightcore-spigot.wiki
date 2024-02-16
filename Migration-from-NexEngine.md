@@ -9,7 +9,7 @@ When migrating from **NexEngine** dependency to **nightcore** you will have to u
 
 **However** this might be a huge amount of work for some language configs, so you can enable `Legacy Color Support` in `/nightcore/config.yml` for a quick fix. **BUT** you should **NOT** use this option forever! You should anyway update your language config using new formation as soon as possible.
 
-Also, you have to **manually** update old [Message Options](https://github.com/nulli0n/NexEngine-spigot/wiki/Language-Config#message-options) to new [Message Tags](https://github.com/nulli0n/nightcore-spigot/wiki/Language-Formation#-message-tags).
+Also, you should update old [Message Options](https://github.com/nulli0n/NexEngine-spigot/wiki/Language-Config#message-options) to new [Message Tags](https://github.com/nulli0n/nightcore-spigot/wiki/Language-Formation#-message-tags). However it's still **compatible**.
 
 If some messages appears to be broken no matter what, just remove it completely to generate a working one on plugin reload.
 
