@@ -67,6 +67,7 @@ Here is a list of all tags currently supported by the **nightcore**.
 * `<hover:show_item:"NBT or Material">Hover Me</hover>` - Displays an item when hover the text. You need a string of the compressed item NBT data or item material name.
 
 ## 🕹 Click Event
+* `<click:open_url:"https://google.com/">Click me!</click>` - Opens URL when clicked.
 * `<click:run_command:"/say Hello!">Click me!</click>` - Runs a command when clicked.
 * `<click:suggest_command:"/say Hello!">Click me!</click>` - Suggests a command when clicked.
 * `<click:copy_to_clipboard:"Copied Text">Click me!</click>` - Copies text to clipboard when clicked.
