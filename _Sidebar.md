@@ -11,4 +11,5 @@
 <ul>
 <li>🔠 <a href="https://github.com/nulli0n/nightcore-spigot/wiki/Text-Formation">Text Formation</a></li>
 <li>🇬🇧 <a href="https://github.com/nulli0n/nightcore-spigot/wiki/Language-Formation">Language Formation</a></li>
+<li>🧊 <a href="https://github.com/nulli0n/nightcore-spigot/wiki/ItemStack-Options">Item Settings</a></li>
 </ul>
