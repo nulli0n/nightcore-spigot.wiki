@@ -50,7 +50,7 @@ Here is a list of all tags currently supported by the **nightcore**.
 * `<color:#ff0000>Text</color>` - Colors the text in `#ff0000` hex color.
 
 ## 🌈 Gradient
-* `<gradient:#ff0000:#00ff00>Gradiented Text</gradint>` - Creates a gradient with `#ff0000` to `#00ff00` colors for a text.
+* `<gradient:#ff0000:#00ff00>Gradiented Text</gradient>` - Creates a gradient with `#ff0000` to `#00ff00` colors for a text.
 
 ## 🔤 Font
 * `<font:"font_name">Custom Font Text</font>` - Sets `font_name` as a text font.
